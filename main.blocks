@@ -1,0 +1,61 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="$$01.])b/~vxh1{VThH5">Omega Zero</variable><variable id=")~zsSRuO^?re$nlSo{%U">The Runner</variable><variable id="FHOTOtkp^q3u0PSwy|36">myEnememy</variable><variable id="qYslg@JlqhUW+tqqFsZ!">mySprite</variable><variable id="vBw~I1$zxgTX](H7XJI4">myEnemy</variable><variable id="y;-3u$[ab_l54i*yY];f">Personaje</variable><variable type="KIND_SpriteKind" id="I]HU4j}X1fuJz)51([V]">Player</variable><variable type="KIND_SpriteKind" id="WU#+YL-EO}#oKRUcSS+S">Projectile</variable><variable type="KIND_SpriteKind" id="hL.qGZL*qM~H;zU9+LxA">Food</variable><variable type="KIND_SpriteKind" id="Ht(Nz;gF:@8|NI;p;kD^">Enemy</variable></variables><block type="pxt-on-start" id="|qAG/evtQX.5*wE9sz}`" x="0" y="0"><statement name="HANDLER"><block type="variables_set" id="RxoqD={ewn:,}Cm[Zf}="><field name="VAR" id="$$01.])b/~vxh1{VThH5">Omega Zero</field><value name="VALUE"><shadow type="math_number" id="B_n0(be/.Xycoq~gD2(L"><field name="NUM">0</field></shadow><block type="spritescreate" id="_Cg?G;q%,U~r|TDfxbLy"><value name="img"><shadow type="screen_image_picker" id="g=CW,jXFJ,1$j#JN!G*!"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . 3 . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow><block type="screen_image_picker" id="QnRUuD9$a*|{#5LDMnep"><field name="img">assets.image`Omega Zero`</field><data>{"commentRefs":[],"fieldData":{"img":"myImages.image1"}}</data></block></value><value name="kind"><shadow type="spritekind" id="3ljYzM78^/$RC7*{gYq~"><field name="MEMBER">Player</field></shadow></value></block></value><next><block type="variables_set" id="5}kZ_5$Wmn,u/@gV4+uY"><field name="VAR" id=")~zsSRuO^?re$nlSo{%U">The Runner</field><value name="VALUE"><shadow type="math_number" id="}t|:bfnEj2[S=O?h/:3f"><field name="NUM">0</field></shadow><block type="spritescreate" id="z;yj^sCbHf,p[sclR?@4"><value name="img"><shadow type="screen_image_picker" id="+g4]QW)PI6crr}_J9B=f"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="yCmG]}y^.Qs4`v${KRpn"><field name="MEMBER">Enemy</field></shadow></value></block></value><next><block type="spriteFollowOtherSprite" id="FfN]+A;5C/*ZMCLm@HaP"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="1" _input_init="true"></mutation><value name="sprite"><block type="variables_get" id="yy*(-9^J+B[}?EN1Mu`+"><field name="VAR" id=")~zsSRuO^?re$nlSo{%U">The Runner</field></block></value><value name="target"><block type="variables_get" id="f*YK*#xCzmbf(`@+:q74"><field name="VAR" id="$$01.])b/~vxh1{VThH5">Omega Zero</field></block></value><value name="speed"><shadow type="math_number" id="L@rS_[ep}5XZ}1x5BnT3"><field name="NUM">50</field></shadow></value><next><block type="game_control_sprite" id="KA/2KJ33ieD!Lsoh=X!H"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="sprite"><block type="variables_get" id="c2HvXu+`G,2(ma4rpC@w"><field name="VAR" id="$$01.])b/~vxh1{VThH5">Omega Zero</field></block></value><value name="vx"><shadow type="spriteSpeedPicker" id="KxpXAsz4Ux]fl)lcXWMq"><field name="speed">100</field></shadow></value><value name="vy"><shadow type="spriteSpeedPicker" id="~]V0VE[P`^u]dL}~Po57"><field name="speed">100</field></shadow></value><next><block type="function_call" id="[6g/_j+IGSM1t^%dS*pU"><mutation name="crear mapa" functionid="uLsqtp{)ApRRGZ@}7NFO"></mutation><next><block type="spriteFollowOtherSprite" id=")!4=S6kg+S.jfT`Wi~/n"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="1" _input_init="true"></mutation><value name="sprite"><block type="variables_get" id="M8kct)%xj{gBzVT^w%fP"><field name="VAR" id="$$01.])b/~vxh1{VThH5">Omega Zero</field></block></value><value name="target"><block type="variables_get" id="rOx?:?vG1qNdAXz)5G6p"><field name="VAR" id=")~zsSRuO^?re$nlSo{%U">The Runner</field></block></value><value name="speed"><shadow type="math_number" id="Y?r//U@OC}Pq]LtwOlM2"><field name="NUM">60</field></shadow></value></block></next></block></next></block></next></block></next></block></next></block></statement></block><block type="spritesoverlap" id="pj~YpoxpxB:9,Cl!hixU" x="786" y="116"><value name="HANDLER_DRAG_PARAM_sprite"><block type="argument_reporter_custom" id="4ZWlOpK:1doN6;qxw4k~" deletable="false"><mutation typename="Sprite"></mutation><field name="VALUE">sprite</field></block></value><value name="kind"><shadow type="spritekind" id=":.4|-R)M)7lwi$6.yJ,Q"><field name="MEMBER">Player</field></shadow></value><value name="HANDLER_DRAG_PARAM_otherSprite"><block type="argument_reporter_custom" id="FV^mrS+H!_nUtO*Vv9:1" deletable="false"><mutation typename="Sprite"></mutation><field name="VALUE">otherSprite</field></block></value><value name="otherKind"><shadow type="spritekind" id="(vhC}^Ic89+7MH(P@-`t"><field name="MEMBER">Enemy</field></shadow></value><statement name="HANDLER"><block type="spriteUnfollow" id="^`0G;uydROwtryJ.C+]]"><value name="this"><block type="variables_get" id="pB!U7iv`9F6yw(-`Bq~p"><field name="VAR" id=")~zsSRuO^?re$nlSo{%U">The Runner</field></block></value><next><block type="spriteUnfollow" id="!t_R7e(UO0J9Cyo]p63Q"><value name="this"><block type="variables_get" id="{(/Dv%|V?SnSXLW-OFFu"><field name="VAR" id="$$01.])b/~vxh1{VThH5">Omega Zero</field></block></value></block></next></block></statement></block><block type="function_definition" id="_:OdT9p?[Nx7A)s/0e=v" x="813" y="315"><mutation name="crear mapa" functionid="uLsqtp{)ApRRGZ@}7NFO"></mutation><field name="function_name">crear mapa</field><statement name="STACK"><block type="set_current_tilemap" id="68-0k1(7=xb,VvAbs9PC"><value name="tilemap"><shadow type="tiles_tilemap_editor" id="-OT!dM!AfSc`#$AO7vPC"><field name="tilemap">tilemap`nivel1`</field><data>{"commentRefs":[],"fieldData":{"tilemap":"nivel1"}}</data></shadow></value><next><block type="gamesetbackgroundimage" id="DN.?f.3,)hz`Wm[27]=E"><value name="img"><shadow type="background_image_picker" id="d_]cB/er,TuXpL%buk/p"><field name="img">img`
+6666666888888888888888888888888888888885888888888888111
+6666666688888888111188888888888888888855588888888511866
+6611111111888888888811118888888888888885888888888886666
+bbb66611111166688888888888888111518888888888bbbbb666661
+ddb666666611166bbbbbb1111888888888888855111bddddb666651
+ddb66666666666bbbbbbbb155188888888885511111bddddb666511
+ddb66111116666bddddddb1155dd6666661111bbbbbbbbbbb611166
+bbbbbbbbb11166bddddddb111111d66666661bddddbbddddbbbbb66
+ddbbbbbbb11116bddddddb111dddd66666666bddddbdddddbdddbb6
+ddbdddddb66666bbbbbbbb1dd666666666666bddddbdddddcdddbb6
+bbbdddddb66666bbdddddb666666666666666bbbbbbbbbbbcbbbbc6
+ddbdddddb66666bbdddddb666111166665511bdddbbbdddbcddddcb
+ddbbbbbbbbbbbbbbdddddb666666611116666bdddbbddddbcddddcb
+ddbddddbbddddbbbbbbbbbbbbbbbbb6666666bdddbbbbbbbcbbbbcb
+bbbddddbbddddbddddddbdbdddddbc6666666bbbbbbddddbcbddbcb
+ddbddddbbddddbddddddbdbdddddbcbbbbbccbdbddbddddbcbddbcb
+ddbbbbbbbbbbbbddddddbdbdddddbbdddddbcbdbddbbbbbbcbbbbcb
+bbbdbdddbddddbbbbbbbbbbbbbbbbbdddddbbbdbddcdddbcdddddcb
+bbbdbdddbddddbddddbddbbddddddbbbbbbbbbbbbbcdddbcdddddcb
+ddbdbdddbbbbbbddddbddcbdddddddbddddddbbbbbcdddbccbbbbcb
+ddbdbdddbddddbddddbddcbdddddddbbbbbbbcbddccbbbcbcbbbccb
+ddcdbdddcddddbbbbbbbbccbbbbbbbcddddbbcbbbccbbbcbcbbcccb
+bbcdbdddcddddbddddcbccccbbbbbccddddbccbbcccdddccbbbcccb
+bccbbbcccbcccbbbbccccccccccccccccccccccccccbbbcbbbccccc
+ccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value></block></next></block></statement></block><block type="keyonevent" id="_;6MC:-W;x=3:y?d3(ke" x="29" y="571"><field name="button">controller.A</field><field name="event">ControllerButtonEvent.Pressed</field><statement name="HANDLER"><block type="controls_if" id="XMRO+T]=;{pX?:_a2]*2"><value name="IF0"><shadow type="logic_boolean" id="ETte3DuFyjf[f^sE:rm@"><field name="BOOL">TRUE</field></shadow><block type="spritehasobstacle" id="t$g2dZ}!UtLWb-3j{!FD"><field name="direction">CollisionDirection.Bottom</field><value name="sprite"><block type="variables_get" id="S;lnLM{!sF~8)c-6Suu:"><field name="VAR" id="$$01.])b/~vxh1{VThH5">Omega Zero</field></block></value></block></value><statement name="DO0"><block type="Sprite_blockCombine_set" id="gU@:1OiME+TZ.c,qX*Zh"><field name="property">Sprite.vy@set</field><value name="mySprite"><block type="variables_get" id="=[3?|PEQ@0]LFlU/(.SC"><field name="VAR" id="$$01.])b/~vxh1{VThH5">Omega Zero</field></block></value><value name="value"><shadow type="math_number" id="GU!ZFQsamibzdZ~r~4)y"><field name="NUM">-200</field></shadow></value></block></statement></block></statement></block></xml>
